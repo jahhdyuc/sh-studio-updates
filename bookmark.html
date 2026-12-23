@@ -7,7 +7,7 @@
   
   <meta property="og:type" content="website">
   <meta property="og:title" content="SH 책갈피 설치파일 다운로드">
-  <meta property="og:description" content="책 TXT를 목소리로 읽어 주는 리더 어플 SH 책갈피 APK (0.15MB)">
+  <meta property="og:description" content="책 TXT를 목소리로 읽어 주는 리더 어플 SH 책갈피 APK (0.16MB)">
   <meta property="og:image" content="https://raw.githubusercontent.com/jahhdyuc/sh-studio-updates/main/apk/sh-bookmark-thumb.png">
   <meta property="og:url" content="https://jahhdyuc.github.io/sh-studio-updates/bookmark.html">
   
@@ -77,21 +77,50 @@
       color: #8C8276;
       line-height: 1.5;
     }
+    .changes {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: #FAF7F2;
+      border: 1px solid #EAE4D9;
+      border-radius: 14px;
+      font-size: 13px;
+      color: #2D251E;
+      line-height: 1.6;
+      text-align: left;
+    }
+    .changes strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+    .changes ul {
+      margin: 0;
+      padding-left: 18px;
+    }
   </style>
 </head>
 <body>
 
   <div class="card">
     <img src="https://raw.githubusercontent.com/jahhdyuc/sh-studio-updates/main/apk/sh-bookmark-thumb.png" alt="SH 책갈피 아이콘" class="icon">
-    <h1>SH 책갈피 v1.2</h1>
+    <h1>SH 책갈피 v1.5</h1>
     <div class="status">✅ 다운로드를 시작했습니다</div>
     
-    <a id="dlBtn" href="https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.2.apk" download="SH책갈피v1.2.apk" class="btn">
-      ⬇️ 다운로드 받기 (0.15MB)
+    <a id="dlBtn" href="https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.5.apk" download="SH책갈피v1.5.apk" class="btn">
+      ⬇️ 다운로드 받기 (0.16MB)
     </a>
     
     <div class="guide">
       자동으로 다운로드가 시작되지 않으면<br>위 버튼을 직접 눌러주세요.
+    </div>
+
+    <div class="changes">
+      <strong>v1.5 변경 사항</strong>
+      <ul>
+        <li>페이지 번호 자동 갱신</li>
+        <li>통화 중 일시정지, 종료 후 재생</li>
+        <li>붙여넣기 제거</li>
+        <li>설정창 바깥 터치 닫기</li>
+      </ul>
     </div>
   </div>
 
@@ -99,13 +128,13 @@
     setTimeout(function() {
       try {
         var link = document.createElement('a');
-        link.href = 'https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.2.apk';
-        link.download = 'SH책갈피v1.2.apk';
+        link.href = 'https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.5.apk';
+        link.download = 'SH책갈피v1.5.apk';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
       } catch(e) {
-        window.location.href = 'https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.2.apk';
+        window.location.href = 'https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EC%B1%85%EA%B0%88%ED%94%BCv1.5.apk';
       }
     }, 800);
   </script>
