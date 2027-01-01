@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0",
-  "downloadUrl": "https://jahhdyuc.github.io/sh-studio-updates/apk/SH%EB%A9%94%EC%8B%A0%EC%A0%80v1.0.apk",
-  "message": "SH 메신저 v1.0",
-  "size": 18227940,
-  "sha256": "72366a3662a0186152e89edf8e1ac6aa7239f6032e4465d5618179f0c472555e"
+  "latestVersionCode": 14,
+  "latestVersionName": "1.13",
+  "downloadUrl": "https://jahhdyuc.github.io/sh-studio-updates/messenger.html",
+  "message": "SH 메신저 v1.13",
+  "size": 18260636,
+  "sha256": "1462d416321d3a95544080219d8263ef68c623d9205d72e1d6330b668a0a7e54"
 }
