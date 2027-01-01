@@ -1,8 +1,8 @@
 {
-  "latestVersionCode": 16,
-  "latestVersionName": "1.15",
+  "latestVersionCode": 18,
+  "latestVersionName": "1.17",
   "downloadUrl": "https://jahhdyuc.github.io/sh-studio-updates/messenger.html",
-  "message": "SH 메신저 v1.15",
+  "message": "SH 메신저 v1.17",
   "size": 18293404,
-  "sha256": "92a4c33a5dcfd3c1f635f3e0927885ced46e0f4049ba3124119f37518551bb41"
+  "sha256": "a2ecef48af516f9c6a38b0d51975a1fd8c3163e3c47db109fc1ea724bac1015b"
 }
